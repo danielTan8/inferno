@@ -8,24 +8,31 @@ import {
 } from "@clerk/nextjs";
 import { FaSpinner } from "react-icons/fa";
 
-const SignIn = () => {
+const SignIn = ({className}: {className:string}) => {
   const { isLoaded } = useUser();
 
   if (!isLoaded) {
     return (
-        <FaSpinner className="ml-5 mt-1 size-4 animate-spin" />
+      <div className="w-full flex justify-center">
+        <FaSpinner className="w-4 h-4 size-4 animate-spin" />
+      </div>
     );
   }
   return (
     <>
       <SignedOut>
         <SignInButton
+          mode="modal"
           fallbackRedirectUrl={"/"}
           forceRedirectUrl={"/dashboard"}
-        />
+        >
+          <button className={className}>Sign in</button>
+        </SignInButton>
       </SignedOut>
       <SignedIn>
-        <SignOutButton redirectUrl="/" />
+        <SignOutButton redirectUrl="/">
+          <button className={className}>Sign out</button>
+        </SignOutButton>
       </SignedIn>
     </>
   );
