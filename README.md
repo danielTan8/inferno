@@ -1,13 +1,11 @@
 ### [inferno](https://infer-no.vercel.app) _> [🚀](https://infer-no.vercel.app)
 
-#### ... visit my other sentinel listing application [luminous](https://luminous-hub.vercel.app)
-
 #### Running Application Locally
 
 ##### First, clone this repo.
 ```bash
 
-git clone https://github.com/kumar-rinku0/inferno.git
+git clone https://github.com/danielTan8/inferno.git
 
 cd inferno
 
